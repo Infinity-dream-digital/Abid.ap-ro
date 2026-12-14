@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Découvrez les créations apéritives et gourmandes d'Abid'Apéro."
+    />
+    <meta name="theme-color" content="#342a25" />
+    <title>Abid'Apéro — Petites pièces, grand plaisir</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__shade" aria-hidden="true"></div>
+
+        <header class="site-header">
+          <a class="brand" href="#" aria-label="Abid'Apéro, accueil">
+            <span class="brand__mark" aria-hidden="true">A</span>
+            <span class="brand__wordmark">Abid'<span>Apéro</span></span>
+          </a>
+          <nav class="site-nav" aria-label="Navigation principale">
+            <a href="#selection">La sélection</a>
+            <a href="#nos-box">Nos box</a>
+            <a href="#composer-box">Composer</a>
+            <a class="site-nav__order" href="#selection">
+              Commander
+            </a>
+          </nav>
+        </header>
+
+        <div class="hero__content">
+          <h1 id="hero-title">Petites pièces,<br /><em>grand plaisir.</em></h1>
+          <p class="hero__intro">
+            Des bouchées faites avec soin, pensées pour se retrouver et savourer
+            l’instant.
+          </p>
+          <a class="hero__link" href="#selection">
+            Découvrir nos créations
+          </a>
+        </div>
+
+        <section
+          class="carousel"
+          id="selection"
+          aria-label="Notre sélection de miniardises"
+          aria-roledescription="carrousel"
+        >
+          <div class="carousel__stage" id="carousel-stage">
+            <article class="treat-card is-active" data-index="0" aria-current="true">
+              <div class="treat-card__photo">
+                <img class="treat-card__image" src="./mini%20burger.jpg" alt="Mini burger Abid'Apéro" />
+                <span class="treat-card__photo-note">Votre photo ici</span>
+              </div>
+              <div class="treat-card__caption">
+                <span class="treat-card__number">01 / 05</span>
+                <h2>Mini burger</h2>
+                <p>À partager, sans compter.</p>
+              </div>
+            </article>
+            <article class="treat-card" data-index="1" aria-hidden="true">
+              <div class="treat-card__photo">
+                <img class="treat-card__image" src="./Mini%20pizza.jpg" alt="Mini pizza Abid'Apéro" />
+                <span class="treat-card__photo-note">Votre photo ici</span>
+              </div>
+              <div class="treat-card__caption">
+                <span class="treat-card__number">02 / 05</span>
+                <h2>Mini pizza</h2>
+                <p>Le classique, à partager.</p>
+              </div>
+            </article>
+            <article class="treat-card" data-index="2" aria-hidden="true">
+              <div class="treat-card__photo">
+                <img class="treat-card__image" src="./Pastelle.jpg" alt="Pastelle Abid'Apéro" />
+                <span class="treat-card__photo-note">Votre photo ici</span>
+              </div>
+              <div class="treat-card__caption">
+                <span class="treat-card__number">03 / 05</span>
+                <h2>Pastelle</h2>
+                <p>Une bouchée pleine de caractère.</p>
+              </div>
+            </article>
+            <article class="treat-card" data-index="3" aria-hidden="true">
+              <div class="treat-card__photo">
+                <img class="treat-card__image" src="./Quiches.jpg" alt="Quiche Abid'Apéro" />
+                <span class="treat-card__photo-note">Votre photo ici</span>
+              </div>
+              <div class="treat-card__caption">
+                <span class="treat-card__number">04 / 05</span>
+                <h2>Quiche</h2>
+                <p>Fondante et délicatement dorée.</p>
+              </div>
+            </article>
+            <article class="treat-card" data-index="4" aria-hidden="true">
+              <div class="treat-card__photo">
+                <img class="treat-card__image" src="./samoussa.jpg" alt="Samoussa Abid'Apéro" />
+                <span class="treat-card__photo-note">Votre photo ici</span>
+              </div>
+              <div class="treat-card__caption">
+                <span class="treat-card__number">05 / 05</span>
+                <h2>Samoussa</h2>
+                <p>Le croustillant de la maison.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="carousel__controls">
+            <button class="carousel__arrow" id="previous" type="button" aria-label="Miniardise précédente">
+              Précédent
+            </button>
+            <div class="carousel__dots" aria-label="Choisir une miniardise">
+              <button class="carousel__dot is-active" type="button" aria-label="Afficher mini burger" aria-current="true" data-go-to="0"></button>
+              <button class="carousel__dot" type="button" aria-label="Afficher mini pizza" data-go-to="1"></button>
+              <button class="carousel__dot" type="button" aria-label="Afficher pastelle" data-go-to="2"></button>
+              <button class="carousel__dot" type="button" aria-label="Afficher quiche" data-go-to="3"></button>
+              <button class="carousel__dot" type="button" aria-label="Afficher samoussa" data-go-to="4"></button>
+            </div>
+            <button class="carousel__arrow" id="next" type="button" aria-label="Miniardise suivante">
+              Suivant
+            </button>
+          </div>
+        </section>
+
+      </section>
+
+      <section class="pub" aria-label="Nos engagements">
+        <article class="pub-feature pub-feature--care">
+          <div class="pub-feature__copy">
+            <p class="pub-feature__eyebrow">La qualité, tout simplement</p>
+            <h2>Du soin dans<br /><em>chaque bouchée.</em></h2>
+            <p class="pub-feature__text">
+              Des recettes préparées avec attention, pour des miniardises
+              généreuses et pleines de goût.
+            </p>
+            <span class="pub-feature__signature">01 <span>/</span> Notre savoir-faire</span>
+          </div>
+          <div class="pub-feature__stage" aria-hidden="true">
+            <img class="pub-feature__float pub-feature__float--one" src="./assets/quiche-detouree.png" alt="" loading="lazy" />
+            <img class="pub-feature__float pub-feature__float--two" src="./assets/pastelle-detouree.png" alt="" loading="lazy" />
+            <img class="pub-feature__main" src="./assets/mini-burger-detoure.png" alt="" loading="lazy" />
+            <span class="pub-feature__spark pub-feature__spark--one">✳</span>
+            <span class="pub-feature__spark pub-feature__spark--two">✦</span>
+          </div>
+        </article>
+
+        <article class="pub-feature pub-feature--fresh">
+          <div class="pub-feature__copy">
+            <p class="pub-feature__eyebrow">Préparé avec attention</p>
+            <h2>Le bon goût<br /><em>du fait maison.</em></h2>
+            <p class="pub-feature__text">
+              Des petites pièces dorées et savoureuses, pensées pour régaler
+              vos invités du premier au dernier service.
+            </p>
+            <span class="pub-feature__signature">02 <span>/</span> Le plaisir de partager</span>
+          </div>
+          <div class="pub-feature__stage" aria-hidden="true">
+            <img class="pub-feature__float pub-feature__float--one" src="./assets/quiche-detouree.png" alt="" loading="lazy" />
+            <img class="pub-feature__float pub-feature__float--two" src="./assets/mini-burger-detoure.png" alt="" loading="lazy" />
+            <img class="pub-feature__main" src="./assets/samoussa-detoure.png" alt="" loading="lazy" />
+            <span class="pub-feature__spark pub-feature__spark--one">✳</span>
+            <span class="pub-feature__spark pub-feature__spark--two">✦</span>
+          </div>
+        </article>
+
+        <article class="pub-feature pub-feature--sharing">
+          <div class="pub-feature__copy">
+            <p class="pub-feature__eyebrow">À retrouver à chaque occasion</p>
+            <h2>Des moments<br /><em>qui se savourent.</em></h2>
+            <p class="pub-feature__text">
+              Un assortiment de petits plaisirs à poser sur la table et à
+              partager en toute confiance.
+            </p>
+            <span class="pub-feature__signature">03 <span>/</span> Abid'Apéro</span>
+          </div>
+          <div class="pub-feature__stage" aria-hidden="true">
+            <img class="pub-feature__float pub-feature__float--one" src="./assets/samoussa-detoure.png" alt="" loading="lazy" />
+            <img class="pub-feature__float pub-feature__float--two" src="./assets/pastelle-detouree.png" alt="" loading="lazy" />
+            <img class="pub-feature__main" src="./assets/quiche-detouree.png" alt="" loading="lazy" />
+            <span class="pub-feature__spark pub-feature__spark--one">✳</span>
+            <span class="pub-feature__spark pub-feature__spark--two">✦</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="box-showcase" id="nos-box" aria-labelledby="boxes-title">
+        <div class="box-showcase__sticky" id="boxes-sticky">
+          <div class="box-showcase__cloud" id="boxes-cloud" aria-hidden="true"></div>
+          <div class="box-showcase__content" id="boxes-content">
+            <header class="boxes-heading">
+              <p class="boxes-heading__eyebrow">À partager sans compter</p>
+              <h2 id="boxes-title">Nos box <em>gourmandes</em></h2>
+              <p>Des compositions et tarifs indicatifs, à personnaliser selon tes envies.</p>
+            </header>
+
+            <div class="boxes-carousel">
+              <div
+                class="boxes-track"
+                id="boxes-track"
+                aria-label="Nos box gourmandes"
+                aria-roledescription="carrousel"
+              >
+                <article class="box-card box-card--discovery" data-box-price="3500">
+                  <div class="box-card__visual">
+                    <img src="./mini%20burger.jpg" alt="Mini burgers de la box découverte" loading="lazy" />
+                    <span class="box-card__tag">Pour découvrir</span>
+                  </div>
+                  <div class="box-card__details">
+                    <p class="box-card__eyebrow">Un premier assortiment</p>
+                    <h3>La Découverte</h3>
+                    <ul class="box-card__contents" aria-label="Composition indicative">
+                      <li>4 mini burgers</li>
+                      <li>4 mini pizzas</li>
+                      <li>4 samoussas · 12 pièces</li>
+                    </ul>
+                    <p class="box-card__price">3 500 FCFA</p>
+                    <button class="box-card__order" type="button" aria-pressed="false" data-box-name="La Découverte">
+                      Commander cette box
+                    </button>
+                  </div>
+                </article>
+
+                <article class="box-card box-card--aperitif" data-box-price="5000">
+                  <div class="box-card__visual">
+                    <img src="./Mini%20pizza.jpg" alt="Mini pizzas pour l’apéritif" loading="lazy" />
+                    <span class="box-card__tag">L'heure de l'apéro</span>
+                  </div>
+                  <div class="box-card__details">
+                    <p class="box-card__eyebrow">À poser au milieu de la table</p>
+                    <h3>L’Apéritive</h3>
+                    <ul class="box-card__contents" aria-label="Composition indicative">
+                      <li>6 mini pizzas</li>
+                      <li>6 quiches</li>
+                      <li>6 samoussas · 18 pièces</li>
+                    </ul>
+                    <p class="box-card__price">5 000 FCFA</p>
+                    <button class="box-card__order" type="button" aria-pressed="false" data-box-name="L’Apéritive">
+                      Commander cette box
+                    </button>
+                  </div>
+                </article>
+
+                <article class="box-card box-card--sharing" data-box-price="8500">
+                  <div class="box-card__visual">
+                    <img src="./samoussa.jpg" alt="Samoussas à partager" loading="lazy" />
+                    <span class="box-card__tag">À partager</span>
+                  </div>
+                  <div class="box-card__details">
+                    <p class="box-card__eyebrow">Le plaisir d'être ensemble</p>
+                    <h3>La Conviviale</h3>
+                    <ul class="box-card__contents" aria-label="Composition indicative">
+                      <li>8 mini burgers</li>
+                      <li>8 pastelles · 8 mini pizzas</li>
+                      <li>8 samoussas · 32 pièces</li>
+                    </ul>
+                    <p class="box-card__price">8 500 FCFA</p>
+                    <button class="box-card__order" type="button" aria-pressed="false" data-box-name="La Conviviale">
+                      Commander cette box
+                    </button>
+                  </div>
+                </article>
+              </div>
+
+              <div class="boxes-controls">
+                <p class="boxes-controls__status" id="boxes-status" aria-live="polite">
+                  Choisissez votre box
+                </p>
+                <div class="boxes-controls__buttons">
+                  <button class="boxes-arrow" id="boxes-previous" type="button" aria-label="Box précédente">
+                    Précédente
+                  </button>
+                  <button class="boxes-arrow" id="boxes-next" type="button" aria-label="Box suivante">
+                    Suivante
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="composer" id="composer-box" aria-labelledby="composer-title">
+        <div class="composer__sticky" id="composer-sticky">
+          <div class="composer-reveal" aria-hidden="true">
+            <div class="composer-reveal__panel composer-reveal__panel--left"></div>
+            <div class="composer-reveal__panel composer-reveal__panel--right"></div>
+            <div class="composer-reveal__blade"></div>
+            <div class="composer-reveal__handle"></div>
+          </div>
+          <div class="composer__inner">
+          <header class="composer__heading">
+            <p class="composer__eyebrow">À vous de choisir</p>
+            <h2 id="composer-title">Composez <em>votre box</em></h2>
+            <p>Choisissez vos gourmandises : chaque produit est vendu par lot de 5.</p>
+          </header>
+
+          <div class="composer-stage" id="composer-stage">
+            <div
+              class="composer-track"
+              id="composer-track"
+              aria-label="Produits à ajouter à votre box"
+              aria-roledescription="carrousel"
+            >
+              <article class="composer-card" data-product data-name="Mini burgers" data-price="2500">
+                <img src="./mini%20burger.jpg" alt="Mini burgers" loading="lazy" />
+                <div class="composer-card__details">
+                  <h3>Mini burgers</h3>
+                  <p>5 pièces <span>·</span> <strong>2 500 FCFA</strong></p>
+                  <div class="composer-card__stepper" aria-label="Quantité de mini burgers">
+                    <button type="button" data-quantity-change="-1" aria-label="Retirer un lot de mini burgers">−</button>
+                    <output data-quantity aria-live="polite">0 lot</output>
+                    <button type="button" data-quantity-change="1" aria-label="Ajouter un lot de mini burgers">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="composer-card" data-product data-name="Mini pizzas" data-price="1500">
+                <img src="./Mini%20pizza.jpg" alt="Mini pizzas" loading="lazy" />
+                <div class="composer-card__details">
+                  <h3>Mini pizzas</h3>
+                  <p>5 pièces <span>·</span> <strong>1 500 FCFA</strong></p>
+                  <div class="composer-card__stepper" aria-label="Quantité de mini pizzas">
+                    <button type="button" data-quantity-change="-1" aria-label="Retirer un lot de mini pizzas">−</button>
+                    <output data-quantity aria-live="polite">0 lot</output>
+                    <button type="button" data-quantity-change="1" aria-label="Ajouter un lot de mini pizzas">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="composer-card" data-product data-name="Pastelles" data-price="1500">
+                <img src="./Pastelle.jpg" alt="Pastelles" loading="lazy" />
+                <div class="composer-card__details">
+                  <h3>Pastelles</h3>
+                  <p>5 pièces <span>·</span> <strong>1 500 FCFA</strong></p>
+                  <div class="composer-card__stepper" aria-label="Quantité de pastelles">
+                    <button type="button" data-quantity-change="-1" aria-label="Retirer un lot de pastelles">−</button>
+                    <output data-quantity aria-live="polite">0 lot</output>
+                    <button type="button" data-quantity-change="1" aria-label="Ajouter un lot de pastelles">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="composer-card" data-product data-name="Quiches" data-price="1000">
+                <img src="./Quiches.jpg" alt="Mini quiches" loading="lazy" />
+                <div class="composer-card__details">
+                  <h3>Quiches</h3>
+                  <p>5 pièces <span>·</span> <strong>1 000 FCFA</strong></p>
+                  <div class="composer-card__stepper" aria-label="Quantité de quiches">
+                    <button type="button" data-quantity-change="-1" aria-label="Retirer un lot de quiches">−</button>
+                    <output data-quantity aria-live="polite">0 lot</output>
+                    <button type="button" data-quantity-change="1" aria-label="Ajouter un lot de quiches">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="composer-card" data-product data-name="Samoussas" data-price="1250">
+                <img src="./samoussa.jpg" alt="Samoussas" loading="lazy" />
+                <div class="composer-card__details">
+                  <h3>Samoussas</h3>
+                  <p>5 pièces <span>·</span> <strong>1 250 FCFA</strong></p>
+                  <div class="composer-card__stepper" aria-label="Quantité de samoussas">
+                    <button type="button" data-quantity-change="-1" aria-label="Retirer un lot de samoussas">−</button>
+                    <output data-quantity aria-live="polite">0 lot</output>
+                    <button type="button" data-quantity-change="1" aria-label="Ajouter un lot de samoussas">+</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="composer-controls">
+            <p class="composer-controls__summary" id="composer-summary" aria-live="polite">
+              Votre box est vide · Total : 0 FCFA
+            </p>
+            <div class="composer-controls__buttons">
+              <button class="composer-arrow" id="composer-previous" type="button" aria-label="Produits précédents">
+                Précédents
+              </button>
+              <button class="composer-arrow" id="composer-next" type="button" aria-label="Produits suivants">
+                Suivants
+              </button>
+            </div>
+          </div>
+          <p class="composer__note">Prix indicatifs à modifier selon tes tarifs.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="order-story" id="commander" aria-labelledby="order-story-title">
+        <div class="order-story__inner">
+          <div class="order-story__visual" aria-hidden="true">
+            <img
+              class="order-story__photo"
+              src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Woman_Eating_Croissant.jpg"
+              alt="Une femme mange un croissant lors d’un moment gourmand."
+              loading="lazy"
+            />
+            <span class="order-story__photo-shade"></span>
+            <span class="order-story__stamp">Le plaisir<br />de partager</span>
+            <img class="order-story__treat" src="./mini%20burger.jpg" alt="" loading="lazy" />
+            <a
+              class="order-story__credit"
+              href="https://commons.wikimedia.org/wiki/File:Woman_Eating_Croissant.jpg"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Photo : Alberto Varela · CC BY 2.0
+            </a>
+          </div>
+
+          <div class="order-story__copy">
+            <p class="order-story__eyebrow">Un petit creux ?</p>
+            <h2 id="order-story-title">Le bonheur tient<br />en <em>une bouchée.</em></h2>
+            <p class="order-story__text">
+              Des miniardises dorées, de bons moments autour de la table et
+              juste ce qu’il faut pour se faire plaisir. À vous de composer
+              votre assortiment préféré.
+            </p>
+            <a class="order-story__cta" href="#composer-box">
+              Composer ma box
+            </a>
+            <p class="order-story__footnote">Préparé avec soin, à partager sans compter.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__main">
+        <div class="site-footer__brand">
+          <a class="brand site-footer__logo" href="#" aria-label="Abid'Apéro, accueil">
+            <span class="brand__mark" aria-hidden="true">A</span>
+            <span class="brand__wordmark">Abid'<span>Apéro</span></span>
+          </a>
+          <p>Petites pièces, grand plaisir.<br />Des gourmandises à partager et des moments à savourer.</p>
+        </div>
+
+        <nav class="site-footer__nav" aria-label="Navigation de pied de page">
+          <h2>Découvrir</h2>
+          <a href="#selection">La sélection</a>
+          <a href="#nos-box">Nos box gourmandes</a>
+          <a href="#composer-box">Composer ma box</a>
+        </nav>
+
+        <div class="site-footer__order">
+          <p class="site-footer__eyebrow">Une envie à partager ?</p>
+          <p>Composez votre assortiment avec vos miniardises préférées.</p>
+          <a href="#composer-box">Commencer ma box</a>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span id="footer-year">2026</span> Abid'Apéro. Tous droits réservés.</p>
+        <a href="#commander">Un moment gourmand, ça se partage.</a>
+      </div>
+    </footer>
+
+    <button class="cart-toggle" id="cart-toggle" type="button" aria-label="Ouvrir le panier" aria-haspopup="dialog" aria-controls="cart-dialog">
+      <span class="cart-toggle__icon" aria-hidden="true">🛒</span>
+      <span class="cart-toggle__count" id="cart-count">0</span>
+    </button>
+
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+      <div class="cart-dialog__panel">
+        <header class="cart-dialog__header">
+          <div>
+            <p class="cart-dialog__eyebrow">Votre sélection</p>
+            <h2 id="cart-title">Mon panier</h2>
+          </div>
+          <button class="cart-dialog__close" id="cart-close" type="button" aria-label="Fermer le panier">×</button>
+        </header>
+
+        <div class="cart-dialog__body">
+          <p class="cart-empty" id="cart-empty">Votre panier est encore vide. Ajoutez une box ou quelques gourmandises.</p>
+          <ul class="cart-items" id="cart-items" aria-label="Articles dans votre panier"></ul>
+          <p class="cart-total">Total <strong id="cart-total">0 FCFA</strong></p>
+
+          <form class="checkout-form" id="checkout-form">
+            <h3>Vos coordonnées</h3>
+            <p class="checkout-form__intro">Remplissez vos informations pour préparer votre demande de commande.</p>
+            <label>
+              Nom complet
+              <input name="name" autocomplete="name" required />
+            </label>
+            <label>
+              Téléphone
+              <input name="phone" type="tel" autocomplete="tel" required />
+            </label>
+            <label>
+              Adresse de livraison
+              <input name="address" autocomplete="street-address" required />
+            </label>
+            <label>
+              Ville
+              <input name="city" autocomplete="address-level2" required />
+            </label>
+            <label>
+              Précisions (facultatif)
+              <textarea name="notes" rows="3"></textarea>
+            </label>
+            <button class="checkout-form__submit" type="submit">Préparer ma commande</button>
+            <p class="checkout-form__status" id="checkout-status" aria-live="polite"></p>
+            <p class="checkout-form__notice">
+              L’envoi réel de la commande sera activé lorsque le contact ou le service de commande sera configuré.
+            </p>
+          </form>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
